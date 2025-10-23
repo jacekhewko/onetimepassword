@@ -2,6 +2,8 @@
 
 A secure web application for sharing sensitive information that can only be viewed once.
 
+<img width="1767" height="897" alt="image" src="https://github.com/user-attachments/assets/41c9dd1b-5d59-4544-8ca2-9eefbea3a290" />
+
 ## Features
 
 - **🔒 Military-grade encryption**: Secrets are encrypted using AES-256-GCM
