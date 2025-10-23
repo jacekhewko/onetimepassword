@@ -4,6 +4,8 @@ A secure web application for sharing sensitive information that can only be view
 
 <img width="1767" height="897" alt="image" src="https://github.com/user-attachments/assets/41c9dd1b-5d59-4544-8ca2-9eefbea3a290" />
 
+<img width="1769" height="740" alt="image" src="https://github.com/user-attachments/assets/f2de77db-396a-428a-808f-a8e9c2a44328" />
+
 ## Features
 
 - **🔒 Military-grade encryption**: Secrets are encrypted using AES-256-GCM
